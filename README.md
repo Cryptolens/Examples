@@ -1,6 +1,10 @@
-# Cryptolens Examples
+# Devolens Software Licensing Examples for C# and VB.NET
 
-This repository contains examples of how [Cryptolens](https://app.cryptolens.io) can be used to license C# and VB.NET projects.
+[Devolens](https://devolens.com/) (formerly Cryptolens) helps you manage software licenses for your .NET applications. These examples show how to activate a license key and check it when your application starts.
+
+Start with [key verification](key-verification) if your application can connect to the internet. If your customers need to keep working offline, see how to [save a signed license and verify it locally](offline-verification).
+
+For installation instructions and the latest code examples, see the [Devolens .NET SDK](https://github.com/Cryptolens/cryptolens-dotnet).
 
 ## Quick start
 
